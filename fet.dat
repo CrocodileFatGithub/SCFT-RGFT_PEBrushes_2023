@@ -1,0 +1,40 @@
+MaxIT=1000000
+chi=5.0000e-01,Nm=100
+Nm_chg=100,N_ctr=100,f_chg= 1.000e+00
+np=1,np_y=1,np_z=1
+dens_graft=9.9999e-02
+
+Chg_surf= 0.000e+00
+L_Deby_S=5.5644e-01,L_Bjer_S=7.1130e-01
+H0=9.9999e+00,V_p=1.0000e+02
+lx= 6.000e+01,ly= 3.162e+00,lz= 3.162e+00
+Nx=120,Ny=9,Nz=9
+dx= 5.000e-01,dy= 3.514e-01,dz= 3.514e-01
+lx_LG=5.0000e+03,Nx_LG=10000,Nx_LG_m=1000
+b0=  1.00e+00,v0=  1.00e+00,p0= 1.000e+00
+Rmax_Gauss= 2.500e+00,Nmax_Gauss=7
+
+c0_plus=5.0000e-02,c0_minus=1.5000e-01
+Z_plus=  3.00e+00,Z_minus= -1.00e+00,Z_polym= -1.00e+00,Z_ctr=  1.00e+00
+a_plus= 2.500e-01,a_minus= 2.500e-01,a_polym= 2.500e-01,a_ctr= 2.500e-01
+v_plus= 0.000e+00,v_minus= 0.000e+00,v_ctr= 0.000e+00
+v_plus_ratio= 0.000e+00,v_minus_ratio= 0.000e+00,v_ctr_ratio= 0.000e+00
+eps_r_P=8.0000e+01,eps_r_S=8.0000e+01,eps_r_W=8.0000e+01
+eps_P=1.1188e-01,eps_S=1.1188e-01
+phB_bulk=1.00000e+00
+mu_s=-1.000e+00,zs=3.6787944e-01
+A_r= 2.300e-16
+wopt= 2.000e-02,wcmp= 2.500e+00
+Sm1=1.0000e-06,Sm2=1.0000e-10
+wopt_PB=2.0000e-04,Sm_PB=1.0000e-10,MaxIT_PB=1
+PB_step=1
+kappa_bulk=1.7971e+00,u2_plus=8.3924e+00,u2_minus=9.3249e-01,u2_ctr=9.3249e-01
+eps_r_W=8.0000e+01,Delta_image=0.0000e+00
+wopt_u= 2.000e-04,G_k_max=  1.00e+04,G_Nk=52
+MaxIT_Green_ADI=1,Step_u_L=400
+R_Green= 4.000e+00
+Nx_Green=16,Ny_Green=22,Nz_Green=22,NxNyNz_Green=7744
+
+with self energy; with long term self energy
+PB with ADI
+Discrete grafting
